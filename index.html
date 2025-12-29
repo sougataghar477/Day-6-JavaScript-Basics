@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="dark:bg-black">
+    <div class="mx-auto max-w-200 grid place-items-center min-h-screen">
+        
+        <form onsubmit="submitForm(event)" class="shadow-2xl p-4 rounded-lg w-80 dark:border-white border" id="form">
+            <h1 class="text-3xl mb-4 dark:text-white">User Form</h1>
+            <div>
+                <label class="font-bold mb-2 dark:text-white inline-block" for="name">Name</label>
+                <input name="name" required class="block mb-2 border-2 rounded-lg p-4 w-full" id="name" type="text"/>
+                <p id="name-message" class="text-red-500 mb-2"></p>
+            </div>
+            <div>
+                <label class="font-bold mb-2 dark:text-white inline-block" for="age">Age</label>
+                <input name="age" required class="block mb-2 border-2 rounded-lg p-4 w-full" id="age" type="number" min="1" minlength="3"/>
+                <p id="age-message" class="text-red-500"></p>
+            </div>
+            <div>
+                <label class="font-bold mb-2 dark:text-white inline-block" for="role">Role</label>
+                <select name="role" id="role" class="w-full border-2 p-4 rounded-lg mb-2">
+                    <option value="user">User</option>
+                    <option value="admin">Admin</option>
+                </select>
+                <p id="role-message" class="text-red-500"></p>
+            </div>
+            <button type="submit" class="w-full bg-black dark:border-white border p-4 rounded-lg text-white inline-block mt-4">Submit</button>
+        </form>
+    </div>
+    <button class="bg-slate-700 fixed bottom-4 right-4 p-4 rounded-lg text-white" onclick="toggleTheme()">Toggle Theme</button>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="/main.js"></script>
+</body>
+</html>
